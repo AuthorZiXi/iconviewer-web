@@ -1,0 +1,22 @@
+{
+  "name": "iconviewer-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rust + WebAssembly web edition of IconViewer Rebuild",
+  "license": "MIT",
+  "scripts": {
+    "serve": "python3 -m http.server 8080 --directory web",
+    "build:wasm": "./build.sh",
+    "test:wasm": "node tests/node_smoke.mjs",
+    "test:ui": "node tests/ui_test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AuthorZiXi/iconviewer-web.git"
+  },
+  "homepage": "https://github.com/AuthorZiXi/iconviewer-web"
+}
